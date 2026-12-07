@@ -1,0 +1,40 @@
+{
+  "metric": "MAE (lower is better)",
+  "baseline": "lag 4 time steps",
+  "scores": {
+    "model": {
+      "mae": 239.67221417657828,
+      "wape": 0.5601126762715081,
+      "peak_f1": 0.1388888888888889,
+      "scenario_cost": 148730.0,
+      "scenario_short_units": 20783.0
+    },
+    "baseline": {
+      "mae": 246.2846153846154,
+      "wape": 0.5755658223524548,
+      "peak_f1": 0.21621621621621623,
+      "scenario_cost": 140893.0,
+      "scenario_short_units": 19579.0
+    }
+  },
+  "model_minus_baseline_mae_95pct_circular_block_bootstrap": [
+    -30.568520896076805,
+    18.676239721594857
+  ],
+  "weather_lag24_used": false,
+  "observed_mae_by_calendar_month": {
+    "2011-09": 160.97046214919166,
+    "2011-10": 230.43722547715723,
+    "2011-11": 329.9177020782412
+  },
+  "train_rows": 700,
+  "test_rows": 260,
+  "train_first": "2011-01-03 00:00:00",
+  "train_last": "2011-08-29 00:00:00",
+  "test_first": "2011-09-05 00:00:00",
+  "test_last": "2011-11-28 00:00:00",
+  "unique_series": 20,
+  "source_sha256": {
+    "retail.xlsx": "f5385cbb54bbebf7196389109c6b0621faab0c304e3702548165e71c84aede8b"
+  }
+}

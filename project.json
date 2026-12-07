@@ -1,0 +1,14 @@
+{
+  "mode": "retail",
+  "title": "Retail Inventory & Stockout Forecaster",
+  "decision": "Replenishment teams choose a one-week order-up-to quantity for each of 20 UK online-retail SKUs.",
+  "source": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "files": [
+    "retail.xlsx"
+  ],
+  "limits": [
+    "2010\u20132011 UK online sales, not multiple brick-and-mortar stores. Transaction units are a sales proxy for demand; observed stockouts and on-hand inventory are unavailable.",
+    "Top SKUs chosen from training only. Cancelled lines and nonpositive quantities are excluded; missing complete weeks are zero sales. The cutoff is 5 September 2011.",
+    "Scenario: order up to forecast plus the training-only 80th percentile positive residual buffer. Penalise observed short units 4:1 versus surplus. No inventory carryover, carrying costs, or vendor delay. This is not achieved stockout savings."
+  ]
+}
